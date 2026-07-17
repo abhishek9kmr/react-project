@@ -1,0 +1,22 @@
+#container{
+    min-width: 100vw;
+    min-height: 100vh;
+    background-color: yellow;
+}
+.input{
+    width: 40rem;
+    height: 40px;
+    margin-top: 1rem;
+}
+.form{
+    flex: 1;
+    flex-direction: column;
+}
+.btn{
+    display: flex;
+    background-color:blanchedalmond;
+    width: 10rem;
+    height: 4rem;
+    align-items: center;
+    justify-content: center;
+}

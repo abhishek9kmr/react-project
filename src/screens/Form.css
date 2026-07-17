@@ -1,0 +1,16 @@
+.form{
+    min-width: 100vw;
+    min-height: 100vh;
+    background-color:aqua;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.btn{
+    width: 50rem;
+    height: 20rem;
+    margin-top: 10rem;
+    background-color: plum;
+}
